@@ -1,0 +1,6 @@
+/* Texts macOS shows for the app in this language. FR, ES, IT and JA are not yet checked by a native speaker. */
+"CFBundleName" = "Zentaker";
+"CFBundleDisplayName" = "Zentaker";
+"NSRemindersFullAccessUsageDescription" = "Zentaker shows your reminders from Today as a garden, adds new ones and checks them off when you finish them in the garden.";
+"NSRemindersUsageDescription" = "Zentaker shows your reminders from Today as a garden, adds new ones and checks them off when you finish them in the garden.";
+"NSHumanReadableCopyright" = "Crafted by Julian Jankowski. Inspired by Matthias Frank. Made with lots of ❤️ and (Kl)aus. Third-party components and licences: Settings, About Zentaker.";

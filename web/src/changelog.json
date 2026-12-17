@@ -1,0 +1,215 @@
+{
+  "_note": "Gemeinsame Quelle für das Changelog in der App (Einstellungen) und auf der Website. Neueste zuerst, ISO-Datum. version null: noch nicht als eigene Version erschienen, dann gilt title. fr, es, it, ja mit KI übersetzt.",
+  "releases": [
+    {
+      "version": null,
+      "date": "2026-12-17",
+      "platform": "Mac",
+      "items": {
+        "de": [
+          "Zen-Modus: Du setzt dich ohne Aufgabe an einen festen Platz in deiner Welt, mit Timer oder offen. Es wächst kein Baum, keine Aufgabe wartet.",
+          "Den Zen-Modus öffnest du über das Ensō oben rechts oder mit der Taste Z. Mit Timer klingt am Ende eine Klangschale.",
+          "Am Sitzplatz erscheint ein ruhiges Zitat. Es blendet nach zwei Minuten aus und lässt sich abschalten. Am See sitzt du auf einem Steg.",
+          "Impulse gibt es jetzt in allen sechs Sprachen.",
+          "Die Übersetzungen sind überarbeitet. In der Sprachwahl steht bei allen Sprachen außer Deutsch „Übersetzt mit KI“.",
+          "Im Fokus steht „Für jetzt aufhören“ mittig auf eigener Zeile.",
+          "Bei einer neuen Aufgabe ist „Anlegen“ ein deutlicher Knopf.",
+          "Die Liste ist mittags besser lesbar.",
+          "Die Welt einer laufenden Sitzung bleibt beim Neustart erhalten.",
+          "Am Berg sind die fernen Gipfel sauber gezeichnet, im Wald glitzert der Bach abends ruhiger.",
+          "Sicherer mit Erinnerungen: Findet die App beim Rückgängigmachen mehrere passende Erinnerungen, rät sie nicht. Scheitert das Abhaken, verschwindet auch der Baum wieder. Eine beschädigte Gartendatei wird nur nach einer gelungenen Sicherung ersetzt.",
+          "Die App liest Erinnerungen bei jedem neuen Tag und alle zehn Minuten neu. So bleibt die Liste für heute aktuell, auch wenn die App über Nacht offen ist.",
+          "Nutzt du Zentaker ohne Anbindung, liest die App keine offenen Erinnerungen und keine Notizen mehr.",
+          "Neuigkeiten: Dieses Changelog steht jetzt auch in der App, unter Einstellungen › Allgemein."
+        ],
+        "en": [
+          "Zen mode: you sit down without a task at a set spot in your world, with a timer or open-ended. No tree grows, no task waits.",
+          "Open zen mode with the ensō at the top right or the Z key. With a timer, a singing bowl sounds at the end.",
+          "A calm quote appears at the seat. It fades after two minutes and can be turned off. At the lake you sit on a jetty.",
+          "Impulses are now available in all six languages.",
+          "The translations have been revised. In the language menu, every language except German says “Translated with AI”.",
+          "In focus, “Stop for now” sits centred on its own line.",
+          "For a new task, “Add” is now a clear button.",
+          "The list is easier to read at midday.",
+          "The world of a running session stays after a restart.",
+          "On the mountain, the distant peaks are drawn cleanly; in the forest, the stream glitters more calmly in the evening.",
+          "Safer with Reminders: if undo finds several matching reminders, the app does not guess. If ticking off fails, the tree disappears again too. A damaged garden file is only replaced after a successful backup.",
+          "The app rereads Reminders at the start of each new day and every ten minutes, so today’s list stays current even if the app stays open overnight.",
+          "If you use Zentaker without a connection, the app no longer reads open reminders or notes.",
+          "What’s New: this changelog is now in the app too, under Settings › General."
+        ],
+        "fr": [
+          "Mode zen : tu t’assieds sans tâche à un endroit fixe de ton monde, avec minuteur ou libre. Aucun arbre ne pousse, aucune tâche n’attend.",
+          "Le mode zen s’ouvre avec l’ensō en haut à droite ou la touche Z. Avec minuteur, un bol chantant résonne à la fin.",
+          "Une citation calme apparaît à l’endroit où tu es assis. Elle s’efface au bout de deux minutes et peut être désactivée. Au lac, tu t’assieds sur un ponton.",
+          "Les impulsions existent désormais dans les six langues.",
+          "Les traductions ont été revues. Dans le choix de la langue, toutes les langues sauf l’allemand indiquent « Traduit avec l’IA ».",
+          "En concentration, « Arrêter pour l’instant » est centré sur sa propre ligne.",
+          "Pour une nouvelle tâche, « Ajouter » est désormais un bouton bien visible.",
+          "La liste est plus lisible à midi.",
+          "Le monde d’une session en cours est conservé après un redémarrage.",
+          "À la montagne, les sommets lointains sont dessinés proprement ; dans la forêt, le ruisseau scintille plus calmement le soir.",
+          "Plus sûr avec Rappels : si l’annulation trouve plusieurs rappels correspondants, l’app ne devine pas. Si le cochage échoue, l’arbre disparaît aussi. Un fichier de jardin endommagé n’est remplacé qu’après une sauvegarde réussie.",
+          "L’app relit Rappels à chaque nouveau jour et toutes les dix minutes. La liste du jour reste ainsi à jour, même si l’app reste ouverte la nuit.",
+          "Si tu utilises Zentaker sans connexion, l’app ne lit plus les rappels non terminés ni les notes.",
+          "Nouveautés : ce journal des modifications est aussi dans l’app, sous Réglages › Général."
+        ],
+        "es": [
+          "Modo zen: te sientas sin tarea en un lugar fijo de tu mundo, con temporizador o libre. No crece ningún árbol, ninguna tarea espera.",
+          "El modo zen se abre con el ensō arriba a la derecha o con la tecla Z. Con temporizador, al final suena un cuenco tibetano.",
+          "En el lugar donde te sientas aparece una cita tranquila. Se desvanece a los dos minutos y se puede desactivar. En el lago te sientas en un embarcadero.",
+          "Los impulsos ya están disponibles en los seis idiomas.",
+          "Las traducciones se han revisado. En la selección de idioma, todos los idiomas salvo el alemán indican «Traducido con IA».",
+          "En el enfoque, «Parar por ahora» aparece centrado en su propia línea.",
+          "En una tarea nueva, «Añadir» es ahora un botón claro.",
+          "La lista se lee mejor al mediodía.",
+          "El mundo de una sesión en curso se mantiene tras reiniciar.",
+          "En la montaña, las cumbres lejanas se dibujan limpias; en el bosque, el arroyo brilla con más calma al atardecer.",
+          "Más seguro con Recordatorios: si al deshacer la app encuentra varios recordatorios que coinciden, no adivina. Si falla marcar como hecho, el árbol también desaparece. Un archivo del jardín dañado solo se sustituye tras una copia de seguridad correcta.",
+          "La app vuelve a leer Recordatorios con cada nuevo día y cada diez minutos. Así la lista de hoy está al día, aunque la app se quede abierta por la noche.",
+          "Si usas Zentaker sin conexión, la app ya no lee recordatorios abiertos ni notas.",
+          "Novedades: este registro de cambios ahora también está en la app, en Ajustes › General."
+        ],
+        "it": [
+          "Modalità zen: ti siedi senza attività in un posto fisso del tuo mondo, con timer o libero. Non cresce nessun albero, nessuna attività aspetta.",
+          "La modalità zen si apre con l’ensō in alto a destra o con il tasto Z. Con il timer, alla fine suona una campana tibetana.",
+          "Nel posto in cui ti siedi appare una citazione tranquilla. Svanisce dopo due minuti e si può disattivare. Al lago ti siedi su un pontile.",
+          "Gli impulsi ora ci sono in tutte e sei le lingue.",
+          "Le traduzioni sono state riviste. Nella scelta della lingua, tutte le lingue tranne il tedesco riportano «Tradotto con l’IA».",
+          "Nella concentrazione, «Basta per ora» è centrato su una riga tutta sua.",
+          "Per una nuova attività, «Aggiungi» è ora un pulsante ben visibile.",
+          "L’elenco si legge meglio a mezzogiorno.",
+          "Il mondo di una sessione in corso resta dopo un riavvio.",
+          "In montagna le vette lontane sono disegnate in modo pulito; nel bosco il ruscello brilla più calmo la sera.",
+          "Più sicuro con Promemoria: se l’annullamento trova più promemoria corrispondenti, l’app non tira a indovinare. Se la spunta non riesce, sparisce anche l’albero. Un file del giardino danneggiato viene sostituito solo dopo un backup riuscito.",
+          "L’app rilegge Promemoria a ogni nuovo giorno e ogni dieci minuti. Così l’elenco di oggi resta aggiornato, anche se l’app resta aperta di notte.",
+          "Se usi Zentaker senza collegamento, l’app non legge più i promemoria non completati né le note.",
+          "Novità: questo registro delle modifiche ora è anche nell’app, in Impostazioni › Generali."
+        ],
+        "ja": [
+          "禅モード：タスクを持たずに、世界の決まった場所に座ります。タイマーありでも、時間なしでも。木は育たず、タスクも待っていません。",
+          "禅モードは右上の円相か Z キーで開きます。タイマーを使うと、終わりにおりんが鳴ります。",
+          "座る場所に、静かな言葉が現れます。2分たつと消え、オフにもできます。湖では桟橋に座ります。",
+          "ひとことが六つの言語すべてで表示されるようになりました。",
+          "翻訳を見直しました。言語の選択では、ドイツ語以外のすべての言語に「AIによる翻訳」と表示されます。",
+          "集中中、「いったんやめる」は中央の独立した行に表示されます。",
+          "新しいタスクの「追加」が、はっきりしたボタンになりました。",
+          "真昼のリストが読みやすくなりました。",
+          "進行中のセッションの世界は、再起動しても保たれます。",
+          "山では遠くの峰がきれいに描かれ、森では夕方の小川のきらめきが穏やかになりました。",
+          "リマインダーとの連携がより安全に：取り消しのときに当てはまるリマインダーが複数あれば、アプリは推測しません。完了にできなかったときは、木も消えます。壊れた庭のファイルは、バックアップが成功したときだけ置き換えます。",
+          "日付が変わるたび、そして10分ごとにリマインダーを読み直します。アプリを夜通し開いたままでも、今日のリストはいつも最新です。",
+          "連携なしで使う場合、未完了のリマインダーやメモは読み込まなくなりました。",
+          "新機能：この変更履歴はアプリの「設定 › 一般」でも読めます。"
+        ]
+      },
+      "title": {
+        "de": "Seit Version 1.0",
+        "en": "Since version 1.0",
+        "fr": "Depuis la version 1.0",
+        "es": "Desde la versión 1.0",
+        "it": "Dalla versione 1.0",
+        "ja": "バージョン1.0以降"
+      }
+    },
+    {
+      "version": "1.0",
+      "date": "2026-12-15",
+      "platform": "Mac",
+      "items": {
+        "de": [
+          "Vier Welten: Wald mit Bach, See, Meer und Berg. Jeder Start beginnt in einer anderen, im Umschalter wählst du selbst.",
+          "Das Licht folgt der Tageszeit. Du kannst auch selbst Morgenrot, Mittag, Sonnenuntergang, Dämmerung oder Nacht wählen.",
+          "Fokus: Du gibst einer Aufgabe 10, 25 oder 50 Minuten. Solange du daran bist, wächst ein Baum.",
+          "Aufgaben kommen aus Apple Erinnerungen oder stehen nur in der App. Was du abhakst, ist auch in Erinnerungen erledigt.",
+          "Jede erledigte Aufgabe bleibt als Baum an deinem Weg. Mit „Früher“ gehst du zurück, unten links zählen die Tage in Folge.",
+          "Leise Klänge je Welt, im Wald mit Bachplätschern.",
+          "Impulse: kurze Sätze von Goethe unten rechts, in den Einstellungen abschaltbar.",
+          "Eine kurze Tour beim ersten Start.",
+          "Sechs Sprachen: Deutsch, Englisch, Französisch, Spanisch, Italienisch und Japanisch.",
+          "Neues App-Symbol: ein Wisterienbaum."
+        ],
+        "en": [
+          "Four worlds: forest with a stream, lake, sea and mountain. Every start begins in a different one, and you can choose yourself in the switcher.",
+          "The light follows the time of day. You can also choose Dawn, Midday, Sunset, Dusk or Night yourself.",
+          "Focus: you give a task 10, 25 or 50 minutes. While you work on it, a tree grows.",
+          "Tasks come from Apple Reminders or live only in the app. What you tick off is done in Reminders too.",
+          "Every finished task stays as a tree along your path. “Earlier” takes you back, and the days in a row are counted at the bottom left.",
+          "Quiet sounds for each world, with a babbling stream in the forest.",
+          "Impulses: short lines by Goethe at the bottom right, which you can turn off in the settings.",
+          "A short tour on first launch.",
+          "Six languages: German, English, French, Spanish, Italian and Japanese.",
+          "New app icon: a wisteria tree."
+        ],
+        "fr": [
+          "Quatre mondes : forêt avec ruisseau, lac, mer et montagne. Chaque démarrage commence dans un autre, et tu choisis toi-même dans le sélecteur.",
+          "La lumière suit l’heure de la journée. Tu peux aussi choisir toi-même Aube, Midi, Coucher de soleil, Crépuscule ou Nuit.",
+          "Concentration : tu donnes 10, 25 ou 50 minutes à une tâche. Tant que tu y travailles, un arbre pousse.",
+          "Les tâches viennent de Rappels d’Apple ou n’existent que dans l’app. Ce que tu coches est aussi terminé dans Rappels.",
+          "Chaque tâche terminée reste comme arbre le long de ton chemin. « Plus tôt » te ramène en arrière, et les jours d’affilée sont comptés en bas à gauche.",
+          "Des sons discrets pour chaque monde, avec le clapotis d’un ruisseau dans la forêt.",
+          "Impulsions : de courtes phrases de Goethe en bas à droite, désactivables dans les réglages.",
+          "Une courte visite au premier démarrage.",
+          "Six langues : allemand, anglais, français, espagnol, italien et japonais.",
+          "Nouvelle icône : une glycine."
+        ],
+        "es": [
+          "Cuatro mundos: bosque con arroyo, lago, mar y montaña. Cada inicio empieza en uno distinto, y en el selector eliges tú.",
+          "La luz sigue la hora del día. También puedes elegir tú Alba, Mediodía, Atardecer, Anochecer o Noche.",
+          "Enfoque: das a una tarea 10, 25 o 50 minutos. Mientras trabajas en ella, crece un árbol.",
+          "Las tareas vienen de Recordatorios de Apple o están solo en la app. Lo que marcas como hecho también queda hecho en Recordatorios.",
+          "Cada tarea hecha se queda como árbol junto a tu camino. Con «Antes» vuelves atrás, y abajo a la izquierda se cuentan los días seguidos.",
+          "Sonidos suaves para cada mundo, con el murmullo de un arroyo en el bosque.",
+          "Impulsos: frases breves de Goethe abajo a la derecha, que puedes desactivar en los ajustes.",
+          "Un recorrido breve al iniciar por primera vez.",
+          "Seis idiomas: alemán, inglés, francés, español, italiano y japonés.",
+          "Nuevo icono: una glicinia."
+        ],
+        "it": [
+          "Quattro mondi: bosco con ruscello, lago, mare e montagna. Ogni avvio comincia in uno diverso, e nel selettore scegli tu.",
+          "La luce segue l’ora del giorno. Puoi anche scegliere tu Alba, Mezzogiorno, Tramonto, Crepuscolo o Notte.",
+          "Concentrazione: dai a un’attività 10, 25 o 50 minuti. Finché ci lavori, cresce un albero.",
+          "Le attività arrivano da Promemoria di Apple o esistono solo nell’app. Ciò che spunti risulta fatto anche in Promemoria.",
+          "Ogni attività fatta resta come albero lungo il tuo sentiero. Con «Prima» torni indietro, e in basso a sinistra si contano i giorni di fila.",
+          "Suoni leggeri per ogni mondo, nel bosco con il gorgoglio di un ruscello.",
+          "Impulsi: brevi frasi di Goethe in basso a destra, disattivabili nelle impostazioni.",
+          "Un breve tour al primo avvio.",
+          "Sei lingue: tedesco, inglese, francese, spagnolo, italiano e giapponese.",
+          "Nuova icona: un glicine."
+        ],
+        "ja": [
+          "四つの世界：小川のある森、湖、海、山。起動のたびに別の世界から始まり、切り替えメニューで自分で選ぶこともできます。",
+          "光は時刻に合わせて変わります。朝焼け、真昼、夕焼け、黄昏、夜を自分で選ぶこともできます。",
+          "集中：タスクに10分、25分、50分のどれかを割り当てます。取り組んでいるあいだ、木が育ちます。",
+          "タスクは Apple リマインダーから取り込むか、アプリの中だけで管理します。完了にしたものは、リマインダーでも完了になります。",
+          "完了したタスクは、それぞれ木になってあなたの道に残ります。「前へ」で過去にさかのぼれます。左下には連続日数が表示されます。",
+          "世界ごとの静かな音。森では小川のせせらぎが聞こえます。",
+          "ひとこと：右下にゲーテの短い言葉。設定でオフにできます。",
+          "初回起動時の短いツアー。",
+          "六つの言語：ドイツ語、英語、フランス語、スペイン語、イタリア語、日本語。",
+          "新しいアイコン：藤の木。"
+        ]
+      }
+    },
+    {
+      "title": {
+        "de": "Davor",
+        "en": "Before",
+        "fr": "Avant",
+        "es": "Antes",
+        "it": "Prima",
+        "ja": "それ以前"
+      },
+      "from": "2026-12-11",
+      "date": "2026-12-14",
+      "text": {
+        "de": "Zentaker entstand als Garten auf Grundlage der Grove-Szene, verbunden mit Apple Erinnerungen. In den Tagen bis Version 1.0 kamen die Einstellungen mit drei Reitern, „Über Zentaker“ und die Welten in ihrer heutigen Form dazu.",
+        "en": "Zentaker began as a garden based on the Grove scene, connected to Apple Reminders. In the days up to version 1.0, the settings with three tabs, “About Zentaker” and the worlds in their current form were added.",
+        "fr": "Zentaker est né comme un jardin basé sur la scène Grove, relié à Rappels d’Apple. Dans les jours précédant la version 1.0 sont venus s’ajouter les réglages à trois onglets, « À propos de Zentaker » et les mondes sous leur forme actuelle.",
+        "es": "Zentaker nació como un jardín basado en la escena Grove, conectado con Recordatorios de Apple. En los días previos a la versión 1.0 se añadieron los ajustes con tres pestañas, «Acerca de Zentaker» y los mundos en su forma actual.",
+        "it": "Zentaker è nato come un giardino basato sulla scena Grove, collegato a Promemoria di Apple. Nei giorni fino alla versione 1.0 si sono aggiunti le impostazioni con tre schede, «Informazioni su Zentaker» e i mondi nella loro forma attuale.",
+        "ja": "Zentaker は、Grove のシーンをもとにした庭として、Apple リマインダーと結びついて生まれました。バージョン1.0までの数日間で、三つのタブを持つ設定、「Zentaker について」、そして現在の形の世界が加わりました。"
+      }
+    }
+  ]
+}

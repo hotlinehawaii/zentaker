@@ -1,0 +1,14 @@
+Sounds (web/public/sounds), all from freesound.org, licence CC0 1.0 (public domain), taken from the HQ previews.
+CC0 asks for no attribution; it is given here voluntarily. Downloaded on 11 Dec 2026, licences checked again on the Freesound pages on 12 Dec 2026.
+
+Moss garden
+- wind.flac: "Ambiance Wind Trees Leaves Moderate Loop" by Nox_Sound, https://freesound.org/s/546759/
+- vogel.mp3: excerpt 4:06 to 4:14 from "Dawn chorus, Hampshire" by richwise, https://freesound.org/s/466242/
+- grillen.mp3: excerpt 0:30 to 0:40 from "Crickets At Night - Raw sound" by Defelozedd94, https://freesound.org/s/522299/
+
+Mountain, lake, sea (loops with a 2 s crossfade at the seam, peaks limited to 8 dB above the mean)
+- berg-wind.flac: excerpt 2:00 to 2:55 from "windy mountain plains" by dwightsabeast, https://freesound.org/s/321412/
+- see.flac: 0:00 to 3:28 from "Kinkaid Lake waves Mix v TWO January 1 2026" by kvgarlic, https://freesound.org/s/840798/
+- see-nacht.flac: excerpt 0:08 to 1:08 from "Lake at night 2.aif" by i_luv_soundz, https://freesound.org/s/412941/
+- meer.flac: excerpt 0:00 to 1:08 from "Distant Waves on Beach" by bdgdoherty, https://freesound.org/s/837248/
+- bach.flac: 0:00 to 1:15 (looped, peaks limited) from "Gentle stream.wav" by nickjb, https://freesound.org/s/690075/ (licence CC0 checked on 14 Dec 2026)

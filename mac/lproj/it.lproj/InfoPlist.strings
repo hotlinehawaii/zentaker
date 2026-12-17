@@ -1,0 +1,6 @@
+/* Texts macOS shows for the app in this language. FR, ES, IT and JA are not yet checked by a native speaker. */
+"CFBundleName" = "Zentaker";
+"CFBundleDisplayName" = "Zentaker";
+"NSRemindersFullAccessUsageDescription" = "Zentaker mostra i tuoi promemoria di Oggi come un giardino, ne aggiunge di nuovi e li spunta quando li completi nel giardino.";
+"NSRemindersUsageDescription" = "Zentaker mostra i tuoi promemoria di Oggi come un giardino, ne aggiunge di nuovi e li spunta quando li completi nel giardino.";
+"NSHumanReadableCopyright" = "Realizzato da Julian Jankowski. Ispirato da Matthias Frank. Sviluppato con tanto ❤️ e (Kl)aus. Componenti di terze parti e licenze: Impostazioni, Informazioni su Zentaker.";

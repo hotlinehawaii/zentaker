@@ -1,0 +1,7 @@
+build/
+web/node_modules/
+web/dist/
+shots/
+.DS_Store
+.umbau/
+garten*.json
