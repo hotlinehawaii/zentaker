@@ -2,6 +2,31 @@
   "_note": "Gemeinsame Quelle für das Changelog in der App (Einstellungen) und auf der Website. Neueste zuerst, ISO-Datum. version null: noch nicht als eigene Version erschienen, dann gilt title. fr, es, it, ja mit KI übersetzt.",
   "releases": [
     {
+      "version": "1.0.1",
+      "date": "2026-12-18",
+      "platform": "Mac",
+      "items": {
+        "de": [
+          "Zentaker sucht jetzt selbst nach Updates (Menü: Nach Updates suchen …)."
+        ],
+        "en": [
+          "Zentaker now looks for updates by itself (menu: Check for Updates…)."
+        ],
+        "fr": [
+          "Zentaker recherche désormais lui-même les mises à jour (menu : Rechercher des mises à jour…)."
+        ],
+        "es": [
+          "Zentaker ahora busca actualizaciones por sí mismo (menú: Buscar actualizaciones…)."
+        ],
+        "it": [
+          "Zentaker ora cerca da solo gli aggiornamenti (menu: Verifica aggiornamenti…)."
+        ],
+        "ja": [
+          "Zentaker がアップデートを自動で確認するようになりました（メニュー：アップデートを確認…）。"
+        ]
+      }
+    },
+    {
       "version": null,
       "date": "2026-12-17",
       "platform": "Mac",
@@ -17,7 +42,7 @@
           "Die Liste ist mittags besser lesbar.",
           "Die Welt einer laufenden Sitzung bleibt beim Neustart erhalten.",
           "Am Berg sind die fernen Gipfel sauber gezeichnet, im Wald glitzert der Bach abends ruhiger.",
-          "Sicherer mit Erinnerungen: Findet die App beim Rückgängigmachen mehrere passende Erinnerungen, rät sie nicht. Scheitert das Abhaken, verschwindet auch der Baum wieder. Eine beschädigte Gartendatei wird nur nach einer gelungenen Sicherung ersetzt.",
+          "Sicherer mit Erinnerungen: Findet die App beim Rückgängigmachen mehrere passende Erinnerungen, rät sie nicht. Scheitert das Abhaken, verschwindet auch der Baum wieder. Eine beschädigte Datendatei wird nur nach einer gelungenen Sicherung ersetzt.",
           "Die App liest Erinnerungen bei jedem neuen Tag und alle zehn Minuten neu. So bleibt die Liste für heute aktuell, auch wenn die App über Nacht offen ist.",
           "Nutzt du Zentaker ohne Anbindung, liest die App keine offenen Erinnerungen und keine Notizen mehr.",
           "Neuigkeiten: Dieses Changelog steht jetzt auch in der App, unter Einstellungen › Allgemein."
@@ -33,7 +58,7 @@
           "The list is easier to read at midday.",
           "The world of a running session stays after a restart.",
           "On the mountain, the distant peaks are drawn cleanly; in the forest, the stream glitters more calmly in the evening.",
-          "Safer with Reminders: if undo finds several matching reminders, the app does not guess. If ticking off fails, the tree disappears again too. A damaged garden file is only replaced after a successful backup.",
+          "Safer with Reminders: if undo finds several matching reminders, the app does not guess. If ticking off fails, the tree disappears again too. A damaged data file is only replaced after a successful backup.",
           "The app rereads Reminders at the start of each new day and every ten minutes, so today’s list stays current even if the app stays open overnight.",
           "If you use Zentaker without a connection, the app no longer reads open reminders or notes.",
           "What’s New: this changelog is now in the app too, under Settings › General."
@@ -49,7 +74,7 @@
           "La liste est plus lisible à midi.",
           "Le monde d’une session en cours est conservé après un redémarrage.",
           "À la montagne, les sommets lointains sont dessinés proprement ; dans la forêt, le ruisseau scintille plus calmement le soir.",
-          "Plus sûr avec Rappels : si l’annulation trouve plusieurs rappels correspondants, l’app ne devine pas. Si le cochage échoue, l’arbre disparaît aussi. Un fichier de jardin endommagé n’est remplacé qu’après une sauvegarde réussie.",
+          "Plus sûr avec Rappels : si l’annulation trouve plusieurs rappels correspondants, l’app ne devine pas. Si le cochage échoue, l’arbre disparaît aussi. Un fichier de données endommagé n’est remplacé qu’après une sauvegarde réussie.",
           "L’app relit Rappels à chaque nouveau jour et toutes les dix minutes. La liste du jour reste ainsi à jour, même si l’app reste ouverte la nuit.",
           "Si tu utilises Zentaker sans connexion, l’app ne lit plus les rappels non terminés ni les notes.",
           "Nouveautés : ce journal des modifications est aussi dans l’app, sous Réglages › Général."
@@ -65,7 +90,7 @@
           "La lista se lee mejor al mediodía.",
           "El mundo de una sesión en curso se mantiene tras reiniciar.",
           "En la montaña, las cumbres lejanas se dibujan limpias; en el bosque, el arroyo brilla con más calma al atardecer.",
-          "Más seguro con Recordatorios: si al deshacer la app encuentra varios recordatorios que coinciden, no adivina. Si falla marcar como hecho, el árbol también desaparece. Un archivo del jardín dañado solo se sustituye tras una copia de seguridad correcta.",
+          "Más seguro con Recordatorios: si al deshacer la app encuentra varios recordatorios que coinciden, no adivina. Si falla marcar como hecho, el árbol también desaparece. Un archivo de datos dañado solo se sustituye tras una copia de seguridad correcta.",
           "La app vuelve a leer Recordatorios con cada nuevo día y cada diez minutos. Así la lista de hoy está al día, aunque la app se quede abierta por la noche.",
           "Si usas Zentaker sin conexión, la app ya no lee recordatorios abiertos ni notas.",
           "Novedades: este registro de cambios ahora también está en la app, en Ajustes › General."
@@ -81,7 +106,7 @@
           "L’elenco si legge meglio a mezzogiorno.",
           "Il mondo di una sessione in corso resta dopo un riavvio.",
           "In montagna le vette lontane sono disegnate in modo pulito; nel bosco il ruscello brilla più calmo la sera.",
-          "Più sicuro con Promemoria: se l’annullamento trova più promemoria corrispondenti, l’app non tira a indovinare. Se la spunta non riesce, sparisce anche l’albero. Un file del giardino danneggiato viene sostituito solo dopo un backup riuscito.",
+          "Più sicuro con Promemoria: se l’annullamento trova più promemoria corrispondenti, l’app non tira a indovinare. Se la spunta non riesce, sparisce anche l’albero. Un file di dati danneggiato viene sostituito solo dopo un backup riuscito.",
           "L’app rilegge Promemoria a ogni nuovo giorno e ogni dieci minuti. Così l’elenco di oggi resta aggiornato, anche se l’app resta aperta di notte.",
           "Se usi Zentaker senza collegamento, l’app non legge più i promemoria non completati né le note.",
           "Novità: questo registro delle modifiche ora è anche nell’app, in Impostazioni › Generali."
@@ -97,7 +122,7 @@
           "真昼のリストが読みやすくなりました。",
           "進行中のセッションの世界は、再起動しても保たれます。",
           "山では遠くの峰がきれいに描かれ、森では夕方の小川のきらめきが穏やかになりました。",
-          "リマインダーとの連携がより安全に：取り消しのときに当てはまるリマインダーが複数あれば、アプリは推測しません。完了にできなかったときは、木も消えます。壊れた庭のファイルは、バックアップが成功したときだけ置き換えます。",
+          "リマインダーとの連携がより安全に：取り消しのときに当てはまるリマインダーが複数あれば、アプリは推測しません。完了にできなかったときは、木も消えます。壊れたデータファイルは、バックアップが成功したときだけ置き換えます。",
           "日付が変わるたび、そして10分ごとにリマインダーを読み直します。アプリを夜通し開いたままでも、今日のリストはいつも最新です。",
           "連携なしで使う場合、未完了のリマインダーやメモは読み込まなくなりました。",
           "新機能：この変更履歴はアプリの「設定 › 一般」でも読めます。"
@@ -203,12 +228,12 @@
       "from": "2026-12-11",
       "date": "2026-12-14",
       "text": {
-        "de": "Zentaker entstand als Garten auf Grundlage der Grove-Szene, verbunden mit Apple Erinnerungen. In den Tagen bis Version 1.0 kamen die Einstellungen mit drei Reitern, „Über Zentaker“ und die Welten in ihrer heutigen Form dazu.",
-        "en": "Zentaker began as a garden based on the Grove scene, connected to Apple Reminders. In the days up to version 1.0, the settings with three tabs, “About Zentaker” and the worlds in their current form were added.",
-        "fr": "Zentaker est né comme un jardin basé sur la scène Grove, relié à Rappels d’Apple. Dans les jours précédant la version 1.0 sont venus s’ajouter les réglages à trois onglets, « À propos de Zentaker » et les mondes sous leur forme actuelle.",
-        "es": "Zentaker nació como un jardín basado en la escena Grove, conectado con Recordatorios de Apple. En los días previos a la versión 1.0 se añadieron los ajustes con tres pestañas, «Acerca de Zentaker» y los mundos en su forma actual.",
-        "it": "Zentaker è nato come un giardino basato sulla scena Grove, collegato a Promemoria di Apple. Nei giorni fino alla versione 1.0 si sono aggiunti le impostazioni con tre schede, «Informazioni su Zentaker» e i mondi nella loro forma attuale.",
-        "ja": "Zentaker は、Grove のシーンをもとにした庭として、Apple リマインダーと結びついて生まれました。バージョン1.0までの数日間で、三つのタブを持つ設定、「Zentaker について」、そして現在の形の世界が加わりました。"
+        "de": "Zentaker entstand auf Grundlage der Grove-Szene, verbunden mit Apple Erinnerungen. In den Tagen bis Version 1.0 kamen die Einstellungen mit drei Reitern, „Über Zentaker“ und die Welten in ihrer heutigen Form dazu.",
+        "en": "Zentaker began on the basis of the Grove scene, connected to Apple Reminders. In the days up to version 1.0, the settings with three tabs, “About Zentaker” and the worlds in their current form were added.",
+        "fr": "Zentaker est né sur la base de la scène Grove, relié à Rappels d’Apple. Dans les jours précédant la version 1.0 sont venus s’ajouter les réglages à trois onglets, « À propos de Zentaker » et les mondes sous leur forme actuelle.",
+        "es": "Zentaker nació a partir de la escena Grove, conectado con Recordatorios de Apple. En los días previos a la versión 1.0 se añadieron los ajustes con tres pestañas, «Acerca de Zentaker» y los mundos en su forma actual.",
+        "it": "Zentaker è nato sulla base della scena Grove, collegato a Promemoria di Apple. Nei giorni fino alla versione 1.0 si sono aggiunti le impostazioni con tre schede, «Informazioni su Zentaker» e i mondi nella loro forma attuale.",
+        "ja": "Zentaker は、Grove のシーンをもとに、Apple リマインダーと結びついて生まれました。バージョン1.0までの数日間で、三つのタブを持つ設定、「Zentaker について」、そして現在の形の世界が加わりました。"
       }
     }
   ]

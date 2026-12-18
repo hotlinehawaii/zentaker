@@ -1,8 +1,8 @@
 # Zentaker
 
-Fokus für deine Aufgaben. Fokus für dich. Zentaker ist ein Fokus-Timer für den Mac, bei dem in ruhigen 3D-Welten für jede erledigte Aufgabe ein Baum wächst. Die App liest Apple Erinnerungen, läuft lokal und sendet nichts ins Internet.
+Fokus für deine Aufgaben. Fokus für dich. Zentaker ist ein Fokus-Timer für den Mac, bei dem in ruhigen 3D-Welten für jede erledigte Aufgabe ein Baum wächst. Die App liest Apple Erinnerungen, läuft lokal und sendet nichts ins Internet. Nur die Update-Suche fragt bei hotlinehawaii.com nach einer neuen Version.
 
-*Focus for your tasks. Focus for you. Zentaker is a focus timer for the Mac in which every finished task grows a tree in calm 3D worlds. It reads Apple Reminders, runs locally and sends nothing to the internet. The app speaks German, English, French, Spanish, Italian and Japanese.*
+*Focus for your tasks. Focus for you. Zentaker is a focus timer for the Mac in which every finished task grows a tree in calm 3D worlds. It reads Apple Reminders, runs locally and sends nothing to the internet. Only the update search asks hotlinehawaii.com for a new version. The app speaks German, English, French, Spanish, Italian and Japanese.*
 
 ## Was die App kann
 
@@ -26,7 +26,7 @@ Braucht Node und die Xcode Command Line Tools.
 ./build.sh --release  # Bau ohne Entwickleroptionen nach build/release/
 ```
 
-`scripts/release.sh` signiert den Release-Bau mit einer Developer ID und notarisiert ihn (braucht ein Apple-Developer-Konto). Zum Ausprobieren ohne eigene Daten: `open build/Zentaker.app --args --sample`. `npm test` im Ordner `web/` prüft Timer, Bäume, Licht und Serie.
+Die Release-Fassung sucht mit [Sparkle](https://sparkle-project.org) (MIT) nach Updates: Das Menü „Nach Updates suchen …“ prüft auf Wunsch, beim zweiten Start fragt Sparkle, ob es selbst nachsehen soll, und installiert nie ohne Rückfrage. `build.sh` lädt Sparkle in einer festen Version nach `vendor/` und prüft die SHA-256. `scripts/release.sh` signiert den Release-Bau mit einer Developer ID und notarisiert ihn (braucht ein Apple-Developer-Konto). Zum Ausprobieren ohne eigene Daten: `open build/Zentaker.app --args --sample`. `npm test` im Ordner `web/` prüft Timer, Bäume, Licht und Serie.
 
 ## Aufbau
 

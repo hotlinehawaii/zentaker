@@ -66,7 +66,7 @@ export const OWN: Impulse[] = [
   own("n24", { de: "Mut wächst|>beim Machen.", en: "Courage grows|>by doing.", fr: "Le courage grandit|>en agissant.", es: "El valor crece|>haciendo.", it: "Il coraggio cresce|>facendo.", ja: "勇気は|>やりながら育つ。" }),
   own("n25", { de: "Ich habe schon|>ganz anderes|>geschafft.", en: "I have managed|>much bigger|>things.", fr: "J’ai déjà|>réussi|>bien plus difficile.", es: "Ya he logrado|>cosas|>mucho más difíciles.", it: "Ho già|>superato|>ben altro.", ja: "これまでに|>もっと大変なことも|>やってきた。" }),
   own("n26", { de: "Auch Umwege|>führen ans Ziel.", en: "Detours|>get you there too.", fr: "Les détours aussi|>mènent au but.", es: "También los rodeos|>llevan a la meta.", it: "Anche le deviazioni|>portano alla meta.", ja: "回り道も|>ゴールに通じている。" }),
-  own("n27", { de: "Mein Garten|wächst|>und ich|>mit ihm.", en: "My garden|grows|>and so|>do I.", fr: "Mon jardin|grandit|>et moi|>avec lui.", es: "Mi jardín|crece|>y yo|>con él.", it: "Il mio giardino|cresce|>e io|>con lui.", ja: "庭が育つ。|>わたしも|>いっしょに。" }),
+  own("n27", { de: "Mein Wald|wächst|>und ich|>mit ihm.", en: "My forest|grows|>and so|>do I.", fr: "Ma forêt|grandit|>et moi|>avec elle.", es: "Mi bosque|crece|>y yo|>con él.", it: "Il mio bosco|cresce|>e io|>con lui.", ja: "森が育つ。|>わたしも|>いっしょに。" }),
   // Leichtigkeit
   own("n28", { de: "Eine Sache|>nach der anderen.", en: "One thing|>at a time.", fr: "Une chose|>après l’autre.", es: "Una cosa|>tras otra.", it: "Una cosa|>alla volta.", ja: "ひとつずつ、|>順番に。" }),
   own("n30", { de: "Langsam|>ist auch|>ein Tempo.", en: "Slow|>is a pace|>too.", fr: "Lentement,|>c’est aussi|>un rythme.", es: "Despacio|>también|>es un ritmo.", it: "Lento|>è anche|>un ritmo.", ja: "ゆっくりも|>ひとつの|>ペース。" }),
@@ -86,7 +86,7 @@ export const OWN: Impulse[] = [
   own("n45", { de: "Ein Haken mehr,|>ein Baum mehr.", en: "One more tick,|>one more tree.", fr: "Une case cochée,|>un arbre de plus.", es: "Una tarea más,|>un árbol más.", it: "Una spunta in più,|>un albero in più.", ja: "ひとつ終えれば、|>木がひとつ。" }),
   own("n46", { de: "Heute|wird etwas|>wachsen.", en: "Something|will grow|>today.", fr: "Aujourd’hui,|quelque chose|>va pousser.", es: "Hoy|algo|>va a crecer.", it: "Oggi|qualcosa|>crescerà.", ja: "今日|何かが|>育つ。" }),
   own("n47", { de: "Ich darf|stolz sein|>auf das,|>was ich tue.", en: "I can be|proud|>of what|>I do.", fr: "Ce que je fais|>mérite|>ma fierté.", es: "Lo que hago|>merece|>mi orgullo.", it: "Ciò che faccio|>merita|>il mio orgoglio.", ja: "していることを|>誇りに|>思っていい。" }),
-  own("n49", { de: "Schritt für Schritt|>wird es|>ein Garten.", en: "Step by step|>it becomes|>a garden.", fr: "Pas à pas|>naît|>un jardin.", es: "Paso a paso|>se hace|>un jardín.", it: "Passo dopo passo|>diventa|>un giardino.", ja: "一歩ずつ、|>庭に|>なっていく。" }),
+  own("n49", { de: "Schritt für Schritt|>wird es|>ein Weg.", en: "Step by step|>it becomes|>a path.", fr: "Pas à pas|>naît|>un chemin.", es: "Paso a paso|>se hace|>un camino.", it: "Passo dopo passo|>diventa|>un sentiero.", ja: "一歩ずつ、|>道に|>なっていく。" }),
   own("n50", { de: "Mit Freude|geht alles|>ein bisschen|>leichter.", en: "With joy|everything|>goes a little|>easier.", fr: "Dans la joie,|tout devient|>un peu|>plus léger.", es: "Con alegría|todo va|>un poco|>más fácil.", it: "Con la gioia|tutto diventa|>un po’|>più leggero.", ja: "楽しんでいると|何でも|>少し|>軽くなる。" }),
 ]
 

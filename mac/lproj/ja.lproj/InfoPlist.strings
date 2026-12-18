@@ -1,6 +1,6 @@
 /* Texts macOS shows for the app in this language. FR, ES, IT and JA are not yet checked by a native speaker. */
 "CFBundleName" = "Zentaker";
 "CFBundleDisplayName" = "Zentaker";
-"NSRemindersFullAccessUsageDescription" = "Zentaker は「今日」のリマインダーを庭として表示し、新しいリマインダーを追加し、庭で完了したものにチェックを付けます。";
-"NSRemindersUsageDescription" = "Zentaker は「今日」のリマインダーを庭として表示し、新しいリマインダーを追加し、庭で完了したものにチェックを付けます。";
+"NSRemindersFullAccessUsageDescription" = "Zentaker は「今日」のリマインダーを表示し、新しいリマインダーを追加し、Zentaker で完了したものにチェックを付けます。";
+"NSRemindersUsageDescription" = "Zentaker は「今日」のリマインダーを表示し、新しいリマインダーを追加し、Zentaker で完了したものにチェックを付けます。";
 "NSHumanReadableCopyright" = "制作：Julian Jankowski。着想：Matthias Frank。たくさんの ❤️ と (Kl)aus で開発。他の作者によるコンポーネントとライセンス：設定の「Zentaker について」";

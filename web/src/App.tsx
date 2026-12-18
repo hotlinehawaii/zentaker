@@ -7,6 +7,7 @@ import { resolveLang, setLang, t, t as words, type Lang } from "./i18n.ts"
 import { Scene } from "./Scene.tsx"
 import { AboutPanel } from "./About.tsx"
 import { NewsPanel } from "./News.tsx"
+import { reportBug } from "./bug.ts"
 import { KeysPanel } from "./Panel.tsx"
 import { Settings, SettingsMark } from "./Settings.tsx"
 import { Tour, type Station } from "./Tour.tsx"
@@ -33,7 +34,7 @@ const SHOW_TOUR = new URLSearchParams(location.search).has("tour")
 /** Finished tasks shown at the foot before "and n more done". */
 const DONE_SHOWN = 3
 /** Commands from the menu bar (and, in a plain browser, from the same keys). */
-type Command = "settings" | "keys" | "about" | "sound" | "light" | "today" | "newTask" | "away" | "back" | "zen" | `world:${number}`
+type Command = "settings" | "keys" | "about" | "bug" | "sound" | "light" | "today" | "newTask" | "away" | "back" | "zen" | `world:${number}`
 
 export function App() {
   const [now, setNow] = useState(() => Date.now())
@@ -670,10 +671,11 @@ export function App() {
     // During the tour the menu's keys wait, except the sound, so nothing opens under the veil.
     if (touring && c !== "sound" && c !== "away" && c !== "back") return
     // A small window is open: only its own keys count; the menu may still turn the sound and put the garden away.
-    if (panel && c !== "sound" && c !== "away" && c !== "back" && c !== "about" && c !== "keys") return
+    if (panel && c !== "sound" && c !== "away" && c !== "back" && c !== "about" && c !== "keys" && c !== "bug") return
     if (c === "settings") setSheet((s) => (s === "settings" ? null : "settings"))
     else if (c === "keys") setPanel("keys")
     else if (c === "about") setPanel("about")
+    else if (c === "bug") reportBug()
     else if (c === "sound") toggleSound()
     else if (c === "away") {
       if (away) return
@@ -779,6 +781,7 @@ export function App() {
               <button type="button" className="path" onClick={() => change({ source: "garden" })}>
                 <span>{w.useWithout}</span><small>{w.gardenNote}</small>
               </button>
+              <p className="soft services-later">{w.moreAppsLater}</p>
             </div>
 
             <p className="soft hint">{w.changeLater}</p>

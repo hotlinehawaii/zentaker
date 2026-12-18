@@ -1,6 +1,7 @@
 // The settings: a sheet of paper that slides in from the right over the garden, in the same tone as the
 // world menu. Three tabs, each fits on one screen. Every choice sits in a light card: the name on the left,
 // the menu or switch on the right, always in the same place. Every choice applies at once; nothing to save.
+import { reportBug } from "./bug.ts"
 import { createContext, useContext, useEffect, useId, useRef, useState, type KeyboardEvent as ReactKey, type ReactNode } from "react"
 import { loginItem, openLoginItems, type Access, type List } from "./data.ts"
 import { LANG_NAMES, LANGS, systemLang, t, UNCHECKED, wordsFor, type Lang } from "./i18n.ts"
@@ -183,6 +184,7 @@ export function Settings({ choice, access, lists, onChange, onAllow, onClose, on
               <Go label={w.tourAgain} onClick={onTour} disabled={locked} />
               <Go label={w.keysHeading} onClick={onKeys} />
               <Go label={w.news} onClick={onNews} />
+              <Go label={w.reportBug} onClick={reportBug} />
               <Go label={w.aboutApp} onClick={onAbout} />
             </Card>
           </section>

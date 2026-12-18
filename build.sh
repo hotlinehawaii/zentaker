@@ -27,15 +27,38 @@ cp THIRD_PARTY_*.txt "$APP/Contents/Resources/"
 for l in de en fr es it ja; do mkdir -p "$APP/Contents/Resources/$l.lproj"; cp mac/lproj/$l.lproj/InfoPlist.strings "$APP/Contents/Resources/$l.lproj/"; done
 [[ -f mac/AppIcon.icns ]] && cp mac/AppIcon.icns "$APP/Contents/Resources/AppIcon.icns"
 
+# Sparkle (update search) from its signed release on GitHub, checked against a fixed SHA-256 so every
+# public build uses the same bytes. Unpacked into vendor/sparkle/, which stays out of git.
+SPARKLE_VERSION=2.11.0
+SPARKLE_SHA256=34940e60a4f8a0b1c3bcbb8a6ecc15a0708b55d0b667e9a3bfc732df354bb89e
+sparkle() {
+  local dir=vendor/sparkle archive=vendor/Sparkle-$SPARKLE_VERSION.tar.xz
+  [[ -f $dir/.version && "$(<$dir/.version)" == "$SPARKLE_VERSION" ]] && return
+  mkdir -p vendor
+  [[ -f $archive ]] || curl -fsSL -o "$archive" "https://github.com/sparkle-project/Sparkle/releases/download/$SPARKLE_VERSION/Sparkle-$SPARKLE_VERSION.tar.xz"
+  if [[ "$(shasum -a 256 "$archive" | cut -d' ' -f1)" != "$SPARKLE_SHA256" ]]; then
+    echo "Sparkle-Archiv hat eine falsche SHA-256: $archive" >&2; rm -f "$archive"; exit 1
+  fi
+  rm -rf "$dir"; mkdir -p "$dir"
+  tar -xf "$archive" -C "$dir"
+  print -r -- "$SPARKLE_VERSION" > "$dir/.version"
+}
+sparkle
+# ditto keeps the framework's symlinks (Versions/Current and the rest), which a signed framework needs.
+rm -rf "$APP/Contents/Frameworks"
+mkdir -p "$APP/Contents/Frameworks"
+ditto vendor/sparkle/Sparkle.framework "$APP/Contents/Frameworks/Sparkle.framework"
+SWIFT_SPARKLE=(-F vendor/sparkle -framework Sparkle -Xlinker -rpath -Xlinker @loader_path/../Frameworks)
+
 BIN="$APP/Contents/MacOS/Zentaker"
 if [[ "$MODE" == "--release" ]]; then
-  swiftc -O -swift-version 5 -target arm64-apple-macos14.0 mac/main.swift -o "$BIN"
+  swiftc -O -swift-version 5 -target arm64-apple-macos14.0 $SWIFT_SPARKLE mac/main.swift -o "$BIN"
   # Ad-hoc only, so the build runs here; scripts/release.sh signs it with the Developer ID.
   codesign --force -s - --identifier de.julianjankowski.zentaker "$APP" >/dev/null
 # The binary (and its signature) only changes with the Swift source or Info.plist, which the signature covers,
 # so the Erinnerungen permission survives page updates.
 elif [[ ! -f "$BIN" || mac/main.swift -nt "$BIN" || mac/Info.plist -nt "$BIN" ]]; then
-  swiftc -O -swift-version 5 -D DEV -target arm64-apple-macos14.0 mac/main.swift -o "$BIN"
+  swiftc -O -swift-version 5 -D DEV -target arm64-apple-macos14.0 $SWIFT_SPARKLE mac/main.swift -o "$BIN"
   # Ad-hoc signature with the bundle id. A new signature means macOS asks once more for Erinnerungen,
   # so it is only renewed with the binary; page updates leave it (and the permission) alone.
   codesign --force -s - --identifier de.julianjankowski.zentaker "$APP" >/dev/null

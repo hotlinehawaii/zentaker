@@ -1,6 +1,6 @@
 /* Texts macOS shows for the app in this language. FR, ES, IT and JA are not yet checked by a native speaker. */
 "CFBundleName" = "Zentaker";
 "CFBundleDisplayName" = "Zentaker";
-"NSRemindersFullAccessUsageDescription" = "Zentaker muestra tus recordatorios de Hoy como un jardín, añade nuevos y los marca como completados cuando los terminas en el jardín.";
-"NSRemindersUsageDescription" = "Zentaker muestra tus recordatorios de Hoy como un jardín, añade nuevos y los marca como completados cuando los terminas en el jardín.";
+"NSRemindersFullAccessUsageDescription" = "Zentaker muestra tus recordatorios de Hoy, añade nuevos y los marca como completados cuando los terminas en Zentaker.";
+"NSRemindersUsageDescription" = "Zentaker muestra tus recordatorios de Hoy, añade nuevos y los marca como completados cuando los terminas en Zentaker.";
 "NSHumanReadableCopyright" = "Elaborado por Julian Jankowski. Inspirado por Matthias Frank. Desarrollado con mucho ❤️ y (Kl)aus. Componentes de terceros y licencias: Ajustes, Acerca de Zentaker.";

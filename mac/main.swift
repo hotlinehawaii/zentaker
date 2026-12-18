@@ -4,6 +4,7 @@
 import AppKit
 import EventKit
 import ServiceManagement
+import Sparkle
 import UniformTypeIdentifiers
 import WebKit
 
@@ -397,7 +398,7 @@ final class Controller: NSObject, NSWindowDelegate, WKScriptMessageHandler, WKNa
         let languages = json(Locale.preferredLanguages)
         // And the language chosen in the settings, so the first word is already the right one.
         let chosen = ((reminders.readStore() as? [String: Any])?["settings"] as? [String: Any])?["lang"] as? String ?? "system"
-        config.userContentController.addUserScript(WKUserScript(source: "window.__zenLanguages = \(languages); window.__zenLang = \(json(chosen)); window.__zenVersion = \(json(Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? ""))", injectionTime: .atDocumentStart, forMainFrameOnly: true))
+        config.userContentController.addUserScript(WKUserScript(source: "window.__zenLanguages = \(languages); window.__zenLang = \(json(chosen)); window.__zenVersion = \(json(Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "")); window.__zenSystem = \(json(ProcessInfo.processInfo.operatingSystemVersionString))", injectionTime: .atDocumentStart, forMainFrameOnly: true))
         #if DEV
         config.preferences.setValue(true, forKey: "developerExtrasEnabled")
         #endif
@@ -662,6 +663,12 @@ final class Controller: NSObject, NSWindowDelegate, WKScriptMessageHandler, WKNa
 
     /// Links in the page open in the browser, never inside the garden.
     func webView(_ webView: WKWebView, decidePolicyFor action: WKNavigationAction, decisionHandler: @escaping (WKNavigationActionPolicy) -> Void) {
+        // A mail link (Fehler melden) goes to the mail app, however the page opened it.
+        if let url = action.request.url, url.scheme == "mailto" {
+            NSWorkspace.shared.open(url)
+            decisionHandler(.cancel)
+            return
+        }
         if let url = action.request.url, url.scheme != "zen", action.navigationType == .linkActivated {
             NSWorkspace.shared.open(url)
             decisionHandler(.cancel)
@@ -825,7 +832,7 @@ final class MenuBar: NSObject, NSMenuDelegate {
             menu.addItem(withTitle: today, action: nil, keyEquivalent: "").isEnabled = false
         }
         if menu.numberOfItems > 0 { menu.addItem(.separator()) }
-        let open = menu.addItem(withTitle: word("open", "Garten öffnen"), action: #selector(openGarden), keyEquivalent: "")
+        let open = menu.addItem(withTitle: word("open", "Zentaker öffnen"), action: #selector(openGarden), keyEquivalent: "")
         open.target = self
         menu.addItem(withTitle: word("quit", "Zentaker beenden"), action: #selector(NSApplication.terminate(_:)), keyEquivalent: "")
     }
@@ -869,6 +876,11 @@ final class MenuBar: NSObject, NSMenuDelegate {
 
 final class AppDelegate: NSObject, NSApplicationDelegate {
     var controller: Controller!
+    #if !DEV
+    /// Sparkle's update search (feed and key in Info.plist). It asks on the second start whether to look
+    /// for updates by itself, and never installs without asking. The development build has none.
+    let updater = SPUStandardUpdaterController(startingUpdater: true, updaterDelegate: nil, userDriverDelegate: nil)
+    #endif
 
     func applicationDidFinishLaunching(_ notification: Notification) {
         buildMenu()
@@ -899,6 +911,14 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         let app = NSMenu()
         // The garden's own "About" window (maker and licences), the same as in the settings.
         add(app, l("about", "Über Zentaker"), "about", "")
+        // Sparkle checks the feed and shows its own window. Greyed out in the development build.
+        let updates = app.addItem(withTitle: l("updates", "Nach Updates suchen …"), action: nil, keyEquivalent: "")
+        #if !DEV
+        updates.target = updater
+        updates.action = #selector(SPUStandardUpdaterController.checkForUpdates(_:))
+        #else
+        updates.isEnabled = false
+        #endif
         app.addItem(.separator())
         add(app, l("settings", "Einstellungen …"), "settings", ",")
         app.addItem(.separator())
@@ -932,7 +952,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
 
         let gardenItem = NSMenuItem()
         main.addItem(gardenItem)
-        let garden = NSMenu(title: l("garden", "Garten"))
+        let garden = NSMenu(title: l("garden", "Welt"))
         add(garden, l("newTask", "Neue Aufgabe"), "newTask", "n")
         garden.addItem(.separator())
         add(garden, l("sound", "Klang an/aus"), "sound", "k")
@@ -956,6 +976,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         main.addItem(helpItem)
         let help = NSMenu(title: l("help", "Hilfe"))
         add(help, l("keys", "Tastenkürzel"), "keys", "")
+        add(help, l("bug", "Fehler melden …"), "bug", "")
         helpItem.submenu = help
         NSApp.helpMenu = help
 
